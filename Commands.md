@@ -1,4 +1,3 @@
-# Commands
 ## Mod
 | Command | Description | Usage |
 | ------- | ----------- | ----- |
