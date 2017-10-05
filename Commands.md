@@ -4,8 +4,8 @@ clear <#messages> - Deletes `x < 1000` number of messages (**requires `Manage Me
 ___
 forceclear <#messages> - Force deletes `x < 1000` number of messages (**requires `Manage Messages` perms**)
 ___
-kick <user> <reason> - Kicks a user and dms them the reason (**requires `Kick Members` perms**)
+kick \<user> \<reason> - Kicks a user and dms them the reason (**requires `Kick Members` perms**)
 ___
-ban <user> <reason> - Bans a user and dms them the reason (**requires `Kick Members` perms**) 
+ban \<user> \<reason> - Bans a user and dms them the reason (**requires `Kick Members` perms**) 
 ___
-unban <user> - unbans a user 
+unban \<user> - unbans a user 
