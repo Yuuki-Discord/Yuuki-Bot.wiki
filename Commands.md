@@ -1,5 +1,5 @@
 ## Owner
-
+___
 ## Mod
 
 clear <#messages> - Deletes `x < 1000` number of messages (**requires `Manage Messages` perms**)
@@ -11,6 +11,15 @@ ___
 ban \<user> \<reason> - Bans a user and dms them the reason (**requires `Kick Members` perms**) 
 ___
 unban \<user> - unbans a user
-__
+___
+
+## Utility
+___
+
+## Misc
+___
+
+# Extra
+___
 
 
