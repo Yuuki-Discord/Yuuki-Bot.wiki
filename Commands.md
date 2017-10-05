@@ -1,8 +1,11 @@
 ## Mod
-| Command | Description | Usage |
-| ------- | ----------- | ----- |
-| clear <# messages>  | Deletes `x < 1000` number of messages (**requires `Manage Messages` perms**) | Yuuki clear 20 |
-| forceclear <#messages> | Force deletes `x < 1000` number of messages (**requires `Manage Messages` perms**)| Yuuki forceclear 20 |
-| kick <user> <reason> | Kicks a user and dms them the reason (**requires `Kick Members` perms**) | Yuuki kick Seriel too cute|
-| ban <user> <reason> | Bans a user and dms them the reason (**requires `Kick Members` perms**) | Yuuki ban Seriel we can't handle her cuteness |
-| unban <user> | unbans a user | Yuuki unban Seriel |
+
+clear <#messages> - Deletes `x < 1000` number of messages (**requires `Manage Messages` perms**)
+___
+forceclear <#messages> - Force deletes `x < 1000` number of messages (**requires `Manage Messages` perms**)
+___
+kick <user> <reason> - Kicks a user and dms them the reason (**requires `Kick Members` perms**)
+___
+ban <user> <reason> - Bans a user and dms them the reason (**requires `Kick Members` perms**) 
+___
+unban <user> - unbans a user 
