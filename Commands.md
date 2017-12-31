@@ -71,7 +71,4 @@ love \<user1> \<user2> - Returns a shipping score
 ___
 randommovie - Sends a random movie
 ___
-## Logging 
-stats - Returns bot statistics
-___
 
