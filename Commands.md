@@ -29,7 +29,7 @@ donate - Retrieves links to donate
 ___
 about - Retrieves information about Yuuki
 ___
-help - What you're reading right now, cutie
+help - What you're reading right now
 ___
 
 ## Extra
