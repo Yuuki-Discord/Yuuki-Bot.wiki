@@ -1,4 +1,3 @@
-# Extra Commands
 The extra category holds fun commands designed to interact with your community!
 
 - `confucius` - Wisdom straight from Confucius!

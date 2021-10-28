@@ -1,4 +1,3 @@
-# Utility Commands
 Utility commands are simple commnads designed to ease your use of Discord.
 
 - `owners` - Retrieves the owners of this bot!

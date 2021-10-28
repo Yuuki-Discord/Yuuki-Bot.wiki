@@ -1,4 +1,3 @@
-## Moderation commands
 Moderation commands help you out with your community.
 
 - `clear [number of messages]` - Deletes `x < 1000` number of messages (**requires `Manage Messages` perms**).

@@ -1,4 +1,3 @@
-# Miscellaneous Commands
 Miscellaneous commands are all about information for the bot.
 
 - `donators` - Retrieves a list of donators.

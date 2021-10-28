@@ -1,5 +1,3 @@
-# Owner Commands
-
 As the owner of the bot, you have access to a few more commands enabling you to control your bot's functionality.
 
 - `reply <dm channel>` - Replies to a user's DM to the bot. You'll need to specify the DM channel as put in the embed of an inbound message.
