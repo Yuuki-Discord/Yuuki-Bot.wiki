@@ -11,7 +11,6 @@ As the owner of the bot, you have access to a few more commands enabling you to 
   - `avatar`. Expects a value of a URL, i.e. `set avatar https://example.com/avatar.png`.
   - `nickname`, setting the bot's nickname for this server to `[value]` if possible.
   - `game`, overriding the set game from config.yml with `[value]`.
-  - `username`. Changes the bot profile's name to `[value]` globally. This is not the bot's nickname for this server.
   - `status`, changing the bot's current status. Expects `invisible`, `idle`, `dnd` or `online` as a `[value]`.
 - `reset [setting type]` resets a subset of settings from `set`.
   - For type `game`, it reads the game specified in config.yml.
